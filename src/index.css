@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Raleway";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./assets/font/Raleway/Raleway-VariableFont_wght.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Open Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("./assets/font/Open_Sans/OpenSans-VariableFont_wdth_wght.ttf") format("truetype");
+}
+
+@theme {
+
+  --color-Black-950: hsl(260, 15%, 5%);
+  --color-Black-900: hsl(260, 15%, 8%);
+  --color-Black-850: hsl(260, 15%, 12%);
+  --color-Black-800: hsl(260, 15%, 18%);
+
+  
+  --color-Purple-500: hsl(270, 70%, 60%);
+  --color-Purple-600: hsl(270, 65%, 50%);
+  --color-Purple-700: hsl(270, 60%, 40%);
+
+  
+  --color-Pink-400: hsl(300, 70%, 65%);
+  --color-White: hsl(0, 0%, 100%);
+  --color-Gray-300: hsl(0, 0%, 75%);
+
+
+  --font-Raleway: "Raleway";
+  --font-Open-Sans: "Open Sans";
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply font-Open-Sans bg-Black-950 text-White;
+}
